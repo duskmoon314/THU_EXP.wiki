@@ -22,3 +22,7 @@
 - [ ] Excel
   - [ ] Introduction
   - [ ] Cheatsheet
+- [ ] VSCode
+  - [ ] Verilog Format
+  - [ ] verilog-formatter
+  - [ ] LaTeX Workshop
