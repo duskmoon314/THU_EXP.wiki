@@ -1,5 +1,7 @@
-[Home](https://github.com/duskmoon314/THU_EXP/wiki)
+## Getting Started
 
-[VSCode](https://github.com/duskmoon314/THU_EXP/wiki/VSCode)
+- [Home](https://github.com/duskmoon314/THU_EXP/wiki)
 
-- [Verilog Format](https://github.com/duskmoon314/THU_EXP/wiki/Verilog-Format)
+- [VSCode](https://github.com/duskmoon314/THU_EXP/wiki/VSCode)
+
+  - [Verilog Format](https://github.com/duskmoon314/THU_EXP/wiki/Verilog-Format)
